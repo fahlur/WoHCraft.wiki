@@ -1,6 +1,6 @@
 # ⚙️ Modified Vanilla Mechanics
 
-Unlike our [Custom Mechanics](Custom-Recipes) which add entirely new items, these are fundamental changes to existing Minecraft behaviors. We have tweaked these vanilla systems to improve game flow, performance, and player experience.
+Unlike our [Custom Mechanics](Custom-Mechanics) which add entirely new items or new mechanics, these are fundamental changes to existing Minecraft behaviors. We have tweaked these vanilla systems to improve game flow, performance, and player experience.
 
 ---
 
