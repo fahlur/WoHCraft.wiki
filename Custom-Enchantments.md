@@ -5,7 +5,7 @@
 Beyond the standard library of enchantments, the server features unique, powerful augments to help you survive the world and master the "void."
 
 ### 🗝️ Acquisition Key
-*   **[T]** : Enchanting Table (Level 30)
+*   **[T]** : Enchanting Table
 *   **[V]** : Villager Trading (Librarians)
 *   **[L]** : Loot & Treasure (Dungeons, Ancient Cities, etc.)
 
