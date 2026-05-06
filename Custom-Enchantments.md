@@ -43,13 +43,20 @@ Beyond the standard library of enchantments, the server features unique, powerfu
 
 ## 📜 How to Acquire
 
-> [!TIP]
-> **Enchanting Table**
-> Most of these enchantments can be found through the standard Level 30 Enchanting Table process, though some are rarer than others.
+Our custom enchantments are integrated into the natural flow of the game. Use the following methods to find them:
+
+### 🔮 Enchanting Table
+**Every enchantment listed above** can be obtained through a standard Level 30 Enchanting Table setup, **EXCEPT for Aerial Agility**. 
+
+### 🤝 Villager Trading
+Looking for a specific book? **All custom enchantments** (including Aerial Agility) are available through Librarian villager trades. Build your trading hall accordingly!
+
+### 🗺️ Treasure & Loot
+If you prefer exploring, **all custom enchantments** have a chance to appear as treasure in loot chests found throughout the world—from Ancient Cities to Shipwrecks.
 
 > [!IMPORTANT]
-> **Treasure Only**
-> Certain high-tier enchants like **Magical Barrier** and **Blessing of Kings** may be found exclusively in loot chests within ancient cities or high-level dungeons.
+> **Aerial Agility Note**
+> Because Aerial Agility is a specialized enchantment for the Ghast Harness, it cannot be rolled on a standard Enchanting Table. You must find it as treasure or trade for it with a Librarian.
 
 ---
 
