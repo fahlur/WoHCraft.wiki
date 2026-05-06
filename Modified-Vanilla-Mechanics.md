@@ -1,6 +1,6 @@
 # ⚙️ Modified Vanilla Mechanics
 
-Unlike our [Custom Mechanics](Custom-Mechanics) which add entirely new items or new mechanics, these are fundamental changes to existing Minecraft behaviors. We have tweaked these vanilla systems to improve game flow, performance, and player experience.
+Unlike our [Custom Mechanics](Custom-Mechanics) which add entirely new items, these are fundamental changes to existing Minecraft behaviors. We have tweaked these vanilla systems to improve game flow, performance, and player experience.
 
 ---
 
@@ -37,6 +37,11 @@ We have modified Vaults to be repeatable resources rather than one-time rewards.
 ---
 
 ## 🛡️ Items & Combat
+
+### 📦 Shulker Box Stacking
+To assist with large-scale projects and inventory organization, we have modified shulker box behavior.
+*   **Modification:** **Empty** Shulker Boxes can now be stacked up to **64**. 
+*   *Note: Boxes containing items still remain unstackable (1 per slot) to prevent infinite storage loops.*
 
 ### 🏺 Totems of Undying
 Totems have been heavily buffed to act as a true "safety net."
