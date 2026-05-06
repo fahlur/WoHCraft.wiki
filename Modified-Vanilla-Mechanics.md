@@ -1,3 +1,5 @@
+> [!NOTE]
+> **Wiki Under Development:** This page is currently a work in progress. Content may be added, removed, or updated as new features are implemented within the **StellarEngine** suite. Check back frequently for the latest information.
 # ⚙️ Modified Vanilla Mechanics
 
 Unlike our [Custom Mechanics](Custom-Mechanics) which add entirely new items, these are fundamental changes to existing Minecraft behaviors. We have tweaked these vanilla systems to improve game flow, performance, and player experience.
