@@ -1,0 +1,60 @@
+# ⚙️ Modified Vanilla Mechanics
+
+Unlike our [Custom Mechanics](Custom-Recipes) which add entirely new items, these are fundamental changes to existing Minecraft behaviors. We have tweaked these vanilla systems to improve game flow, performance, and player experience.
+
+---
+
+## 🌙 World & Survival
+
+### 🦇 Insomnia & Phantoms
+To reduce the frequency of Phantom spawns, the "Insomnia" timer has been extended.
+*   **Modified Mechanic:** Phantoms will now only begin to spawn after **7 in-game days** without sleep (increased from the vanilla 3 days).
+
+### 🏛️ Ancient Cities: Reinforced Deepslate
+The heart of the Ancient City is no longer indestructible.
+*   **Mining Requirement:** Must use a **Pickaxe**.
+*   **Mining Time:** Takes exactly **82.5 seconds** to break.
+*   **Note:** This time is static. It is not affected by tool tier, Haste effects, or the Efficiency enchantment.
+
+### 👃 Sniffers
+The Sniffer's utility has been expanded to more desert-themed blocks.
+*   **Expansion:** Sniffers can now dig for seeds in **Sand** and **Red Sand** in addition to Dirt/Moss variants.
+
+---
+
+## 🗝️ Trial Chambers & Vaults
+
+We have modified Vaults to be repeatable resources rather than one-time rewards. 
+
+| Vault Type | Reset Cooldown |
+| :--- | :--- |
+| **Standard Vault** | 30 Minutes |
+| **Ominous Vault** | 1 Hour |
+
+*   **Checking Time:** Left-click a Vault with the corresponding key (Trial or Ominous) to see exactly how much time remains on your personal cooldown.
+*   **Personal Loot:** These cooldowns are tracked **per player**. One player's reward does not prevent another from opening the vault.
+
+---
+
+## 🛡️ Items & Combat
+
+### 🏺 Totems of Undying
+Totems have been heavily buffed to act as a true "safety net."
+*   **Inventory Access:** Totems will trigger from **anywhere in your inventory**. You are no longer required to hold them in your main or off-hand.
+*   **Void Protection:** If you fall into the **Void**, the Totem will activate, saving you and teleporting you back to safety.
+
+### 🛠️ Anvils & Enchanting
+*   **Level Cap:** The "Too Expensive!" limit has been removed. Anvil costs will **never exceed 39 levels**, allowing you to maintain and upgrade your gear indefinitely.
+*   **Crossbows:** Can now be enchanted with **Flame**, allowing you to fire flaming arrows/fireworks.
+
+### 🐷 Piglin Interaction
+*   **Gold Trims:** Piglins now recognize the value of **Gold Armor Trims**. Wearing any armor piece with a Gold Trim will prevent Piglins from becoming aggressive, just like wearing solid Gold armor.
+
+---
+
+> [!TIP]
+> **Performance Note:** These modifications are handled by the **StellarEngine** to ensure they do not interfere with standard redstone or mob AI logic.
+
+---
+
+_Managed by the **WoHCraft Staff Team**._
