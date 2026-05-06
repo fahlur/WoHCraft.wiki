@@ -4,6 +4,26 @@ Discover unique items and powerful artifacts exclusive to the server. These item
 
 ---
 
+## 🎒 Expanded Bundle
+**Item:** Bundle  
+> *A versatile satchel for the organized traveler.*
+
+We have modified the Bundle recipe to make it more accessible and logical for early-to-mid-game storage needs. This version is more durable and spacious in its "lore" construction.
+
+### Crafting Recipe
+| | | |
+| :---: | :---: | :---: |
+| **String** | **Leather** | **String** |
+| **Leather** | **Chest** | **Leather** |
+| **Leather** | **Leather** | **Leather** |
+
+### 💎 Required Materials & Variations
+*   **2x String:** Used for the stitching.
+*   **1x Storage Core:** You may use either a **Chest** or a **Barrel**.
+*   **6x Binding Material:** You must use 6 of the **same** material (either all **Leather** or all **Rabbit Hide**). You cannot mix and match these in a single craft.
+
+---
+
 ## 🐚 Call of the Wild
 **Item:** Goat Horn (Unique Artifact)  
 > *Bound by the heart of the deep tides. The sky weeps at its command.*
@@ -62,5 +82,13 @@ You can now use the Stonecutter to instantly strip logs or restore bark to strip
 *   **Log ➔ Stripped Log:** Place any standard log into the Stonecutter to receive its stripped counterpart.
 *   **Stripped Log ➔ Log:** Place a stripped log into the Stonecutter to "regrow" the bark and return it to its original state.
 
-> [!TIP]
-> This is a 1:1 conversion and works for all wood types, including Nether stems and Mangrove wood.
+---
+
+## 📖 Usage & Mechanics
+
+*   **Artifact Status:** These items represent the pinnacle of server progression.
+*   **Lore Tags:** Crafted items feature unique lore descriptions to signify they were forged, not found.
+
+---
+
+_Maintained by the **WoHCraft Staff Team**._
