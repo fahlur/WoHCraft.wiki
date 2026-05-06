@@ -59,6 +59,3 @@ The mod adds several items that can be crafted or acquired:
 > **The icon in the corner is red!**
 > This means the mod is not connected to the server or your microphone is not being picked up. Double-check your "Input Device" in the settings menu.
 
----
-
-_For further assistance, please contact the staff team (**JujuBaru** or **Puplova**) on Discord._
