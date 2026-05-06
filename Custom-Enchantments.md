@@ -2,62 +2,48 @@
 
 Beyond the standard library of enchantments, the server features unique, powerful augments to help you survive the world and master the "void."
 
+### 🗝️ Acquisition Key
+*   **[T]** : Enchanting Table (Level 30)
+*   **[V]** : Villager Trading (Librarians)
+*   **[L]** : Loot & Treasure (Dungeons, Ancient Cities, etc.)
+
 ---
 
 ## ⚔️ Weapon Enchantments
-*These enchantments are designed to increase your lethality and utility in combat.*
-
-| Enchantment | Max Level | Lore & Description |
-| :--- | :---: | :--- |
-| **Blessing of Kings** | I | *A remnant of ancient royalty.* 13% chance to deal 50% additional damage on hit. |
-| **Lesser Sharpness** | V | *A modest but reliable edge.* Constant Damage: $0.25 + (0.25 \times \text{level})$. (Incompatible with: Sharpness, Smite, Bane of Arthropods) |
-| **Venom** | III | *Coats the blade in toxic bile.* 10% chance to inflict Poison for 5 seconds. Level increases intensity. (Incompatible with: Withering, Fire Aspect) |
-| **Wisdom** | V | *The blade learns from every strike.* Increases XP drops by 5% per level (up to 125%). |
-| **Withering** | II | *Touch of the abyss.* 10% chance to cause 5 seconds of Wither. Level increases intensity. (Incompatible with: Fire Aspect, Venom) |
+| Enchantment | Max Level | Sources | Lore & Description |
+| :--- | :---: | :---: | :--- |
+| **Blessing of Kings** | I | **[T] [V] [L]** | *A remnant of ancient royalty.* 13% chance to deal 50% additional damage. |
+| **Lesser Sharpness** | V | **[T] [V] [L]** | *A modest but reliable edge.* Damage: $0.25 + (0.25 \times \text{level})$. (No Sharpness/Smite/Bane) |
+| **Venom** | III | **[T] [V] [L]** | *Coats the blade in toxic bile.* 10% chance for Poison. (No Withering/Fire Aspect) |
+| **Wisdom** | V | **[T] [V] [L]** | *The blade learns from every strike.* Increases XP drops by 5% per level. |
+| **Withering** | II | **[T] [V] [L]** | *Touch of the abyss.* 10% chance for Wither effect. (No Fire Aspect/Venom) |
 
 ---
 
 ## 🛡️ Armor Enchantments
-*Defensive augments to punish attackers or traverse the world with ease.*
-
-| Enchantment | Slot | Max Level | Lore & Description |
-| :--- | :--- | :---: | :--- |
-| **Cold Steel** | Chest | III | *Armor as cold as the void.* 10% chance to inflict Mining Fatigue on attackers for 5s. |
-| **Darkness Cloak** | Chest | III | *Step into the shadows.* 10% chance to inflict Blindness on attackers for 5s. |
-| **Fire Shield** | Chest | IV | *The burning fury of the sun.* 10% chance to ignite attackers. (Incompatible with: Ice Shield) |
-| **Ice Shield** | Chest | IV | *The frozen grip of winter.* 10% chance to Freeze attackers. (Incompatible with: Fire Shield) |
-| **Magical Barrier** | All | I | *Woven from pure mana.* Each piece reduces Warden Sonic Boom damage by 10%. |
-| **Step** | Boots | I | *Effortless movement.* Increases step height, allowing you to walk up full blocks. |
+| Enchantment | Slot | Max Level | Sources | Lore & Description |
+| :--- | :--- | :---: | :---: | :--- |
+| **Cold Steel** | Chest | III | **[T] [V] [L]** | *Armor as cold as the void.* 10% chance for Mining Fatigue on attacker. |
+| **Darkness Cloak** | Chest | III | **[T] [V] [L]** | *Step into the shadows.* 10% chance for Blindness on attacker. |
+| **Fire Shield** | Chest | IV | **[T] [V] [L]** | *The burning fury of the sun.* 10% chance to ignite attacker. (No Ice Shield) |
+| **Ice Shield** | Chest | IV | **[T] [V] [L]** | *The frozen grip of winter.* 10% chance to freeze attacker. (No Fire Shield) |
+| **Magical Barrier** | All | I | **[T] [V] [L]** | *Woven from pure mana.* Reduces Warden Sonic Boom damage by 10%. |
+| **Step** | Boots | I | **[T] [V] [L]** | *Effortless movement.* Walk up full blocks automatically. |
 
 ---
 
 ## ⛏️ Tool & Special Enchantments
-*Utilities for the master gatherer and explorer.*
-
-| Enchantment | Slot | Max Level | Lore & Description |
-| :--- | :--- | :---: | :--- |
-| **Lumber** | Axe | I | *The Forest-Feller's gift.* Breaking one log breaks the entire tree connected to it. |
-| **Aerial Agility** | Ghast Harness | V | *The grace of a soaring spirit.* Increases boost power by 15% per level (Max 75%). |
+| Enchantment | Slot | Max Level | Sources | Lore & Description |
+| :--- | :--- | :---: | :---: | :--- |
+| **Lumber** | Axe | I | **[T] [V] [L]** | *The Forest-Feller's gift.* Breaking a log fells the entire tree. |
+| **Aerial Agility** | Harness | V | **[V] [L]** | *The grace of a soaring spirit.* Increases boost power by 15% per level. |
 
 ---
 
-## 📜 How to Acquire
+## 📜 Acquisition FAQ
 
-Our custom enchantments are integrated into the natural flow of the game. Use the following methods to find them:
+> [!NOTE]
+> **Aerial Agility** is a specialized enchantment for the **Ghast Harness**. Because of its unique nature, it is the only enchantment that **cannot** be obtained through a standard Enchanting Table. You must find it as loot or secure a trade from a Librarian.
 
-### 🔮 Enchanting Table
-**Every enchantment listed above** can be obtained through a standard Level 30 Enchanting Table setup, **EXCEPT for Aerial Agility**. 
-
-### 🤝 Villager Trading
-Looking for a specific book? **All custom enchantments** (including Aerial Agility) are available through Librarian villager trades. Build your trading hall accordingly!
-
-### 🗺️ Treasure & Loot
-If you prefer exploring, **all custom enchantments** have a chance to appear as treasure in loot chests found throughout the world—from Ancient Cities to Shipwrecks.
-
-> [!IMPORTANT]
-> **Aerial Agility Note**
-> Because Aerial Agility is a specialized enchantment for the Ghast Harness, it cannot be rolled on a standard Enchanting Table. You must find it as treasure or trade for it with a Librarian.
-
----
-
-_Need a specific build recommendation? Ask **JujuBaru** or **Puplova** for the current meta!_
+> [!TIP]
+> All custom enchantments are compatible with Villager Trading and Treasure Loot, meaning your existing trading halls and exploration routes are fully valid for farming these new items.
