@@ -39,6 +39,7 @@ Beyond the standard library of enchantments, the server features unique, powerfu
 | :--- | :--- | :---: | :---: | :--- |
 | **Lumber** | Axe | I | **[T] [V] [L]** | *The Forest-Feller's gift.* Breaking a log fells the entire tree. |
 | **Aerial Agility** | Harness | V | **[V] [L]** | *The grace of a soaring spirit.* Increases boost power by 15% per level. |
+| Replanter | Hoe | I | [T] [V] [L] | The Lifestitcher’s touch. Automatically consumes one seed to replant fully grown crops upon harvest. Works on: Wheat, Carrots, Potatoes, Beetroots, Nether Wart, and Cocoa Beans. |
 
 ---
 
