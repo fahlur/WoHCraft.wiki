@@ -36,6 +36,20 @@ Upgrade your gear with unique augments like **Blessing of Kings**, **Lumber**, a
 ### 🎙️ [Simple Voice Chat](Simple-Voice-Chat)
 Experience immersive, proximity-based audio. While we recommend the [Voice Chat Mod](Simple-Voice-Chat#installation) for the best experience, the server handles the heavy lifting for you.
 
+### 🎨 [Custom Resource Pack](Resource-Pack)
+To bring our custom items and features—such as the **Copper Paxel** and our unique mechanical overlays—to life, WoHCraft utilizes a custom server resource pack.
+
+*   **Automatic Installation:** When you join the server, you will be prompted to download the required resource pack. We highly recommend clicking **"Yes"** to ensure all custom models, textures, and UI elements appear correctly.
+*   **Manual Setup:** If you accidentally clicked "No" or wish to check your settings:
+    1.  In your multiplayer menu, select **WoHCraft** from your server list.
+    2.  Click **Edit**.
+    3.  Ensure the "Server Resource Packs" setting is set to **Enabled** or **Prompt**.
+    4.  Re-join the server to trigger the download prompt.
+*   **Performance:** Our resource pack is highly optimized. It only replaces necessary assets to support custom gameplay features, ensuring it remains lightweight and does not interfere with your standard gameplay experience.
+
+> [!NOTE]
+> **Troubleshooting:** If you see "magenta and black" textures or missing models, try removing any conflicting local resource packs or re-joining the server to refresh your cached server-specific assets.
+
 ---
 
 > [!TIP]
