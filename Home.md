@@ -37,7 +37,7 @@ Upgrade your gear with unique augments like **Blessing of Kings**, **Lumber**, a
 Experience immersive, proximity-based audio. While we recommend the [Voice Chat Mod](Simple-Voice-Chat#installation) for the best experience, the server handles the heavy lifting for you.
 
 ### 🎨 [Custom Resource Pack](Resource-Pack)
-To bring our custom items and features—such as the **Copper Paxel** and our unique mechanical overlays—to life, WoHCraft utilizes a custom server resource pack.
+To bring our custom items and features—such as the **Paxels** and our unique mechanical overlays—to life, WoHCraft utilizes a custom server resource pack.
 
 *   **Automatic Installation:** When you join the server, you will be prompted to download the required resource pack. We highly recommend clicking **"Yes"** to ensure all custom models, textures, and UI elements appear correctly.
 *   **Manual Setup:** If you accidentally clicked "No" or wish to check your settings:
