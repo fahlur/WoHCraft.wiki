@@ -38,6 +38,7 @@ Beyond the standard library of enchantments, the server features unique, powerfu
 | Enchantment | Slot | Max Level | Sources | Lore & Description |
 | :--- | :--- | :---: | :---: | :--- |
 | **Lumber** | Axe | I | **[T] [V] [L]** | *The Forest-Feller's gift.* Breaking a log fells the entire tree. |
+| **Veinminer** | Pickaxe | I | **[T] [V] [L]** | *The Core-Striker's precision.* Breaking an ore block cascades and shatters the entire connected vein. Seamlessly chains across standard, deepslate, and nether-based geological variants up to a 64-block threshold. |
 | **Aerial Agility** | Harness | V | **[V] [L]** | *The grace of a soaring spirit.* Increases boost power by 15% per level. |
 | Replanter | Hoe | I | [T] [V] [L] | The Lifestitcher’s touch. Automatically consumes one seed to replant fully grown crops upon harvest. Works on: Wheat, Carrots, Potatoes, Beetroots, Nether Wart, and Cocoa Beans. |
 | **SoulBound** | All Gear / Shulkers | I | **None** | *An eternal anchor.* Retains the item in its exact inventory slot upon death instead of dropping it. Works perfectly on individual tools, armor, and entire shulker boxes. <br><br>*(⚠️ **Note:** The enchantment exists in the server files but is currently unreleased; there is no way to acquire it in survival at this time.)* |
