@@ -15,10 +15,10 @@ Beyond the standard library of enchantments, the server features unique, powerfu
 | Enchantment | Max Level | Sources | Lore & Description |
 | :--- | :---: | :---: | :--- |
 | **Blessing of Kings** | I | **[T] [V] [L]** | *A remnant of ancient royalty.* 13% chance to deal 50% additional damage. |
-| **Lesser Sharpness** | V | **[T] [V] [L]** | *A modest but reliable edge.* Damage: $0.25 + (0.25 \times \text{level})$. (No Sharpness/Smite/Bane) |
-| **Venom** | III | **[T] [V] [L]** | *Coats the blade in toxic bile.* 10% chance for Poison. (No Withering/Fire Aspect) |
+| **Lesser Sharpness** | V | **[T] [V] [L]** | *A modest but reliable edge.* Damage: $0.25 + (0.25 \times \text{level})$. <br><br>*(❌ **Incompatible with:** Sharpness, Smite, Bane of Arthropods)* |
+| **Venom** | III | **[T] [V] [L]** | *Coats the blade in toxic bile.* 10% chance for Poison. <br><br>*(❌ **Incompatible with:** Withering, Fire Aspect)* |
 | **Wisdom** | V | **[T] [V] [L]** | *The blade learns from every strike.* Increases XP drops by 5% per level. |
-| **Withering** | II | **[T] [V] [L]** | *Touch of the abyss.* 10% chance for Wither effect. (No Fire Aspect/Venom) |
+| **Withering** | II | **[T] [V] [L]** | *Touch of the abyss.* 10% chance for Wither effect. <br><br>*(❌ **Incompatible with:** Fire Aspect, Venom)* |
 
 ---
 
@@ -27,8 +27,8 @@ Beyond the standard library of enchantments, the server features unique, powerfu
 | :--- | :--- | :---: | :---: | :--- |
 | **Cold Steel** | Chest | III | **[T] [V] [L]** | *Armor as cold as the void.* 10% chance for Mining Fatigue on attacker. |
 | **Darkness Cloak** | Chest | III | **[T] [V] [L]** | *Step into the shadows.* 10% chance for Blindness on attacker. |
-| **Fire Shield** | Chest | IV | **[T] [V] [L]** | *The burning fury of the sun.* 10% chance to ignite attacker. (No Ice Shield) |
-| **Ice Shield** | Chest | IV | **[T] [V] [L]** | *The frozen grip of winter.* 10% chance to freeze attacker. (No Fire Shield) |
+| **Fire Shield** | Chest | IV | **[T] [V] [L]** | *The burning fury of the sun.* 10% chance to ignite attacker. <br><br>*(❌ **Incompatible with:** Ice Shield)* |
+| **Ice Shield** | Chest | IV | **[T] [V] [L]** | *The frozen grip of winter.* 10% chance to freeze attacker. <br><br>*(❌ **Incompatible with:** Fire Shield)* |
 | **Magical Barrier** | All | I | **[T] [V] [L]** | *Woven from pure mana.* Reduces Warden Sonic Boom damage by 10%. |
 | **Step** | Boots | I | **[T] [V] [L]** | *Effortless movement.* Walk up full blocks automatically. |
 
@@ -38,10 +38,10 @@ Beyond the standard library of enchantments, the server features unique, powerfu
 | Enchantment | Slot | Max Level | Sources | Lore & Description |
 | :--- | :--- | :---: | :---: | :--- |
 | **Lumber** | Axe | I | **[T] [V] [L]** | *The Forest-Feller's gift.* Breaking a log fells the entire tree. |
-| **Veinminer** | Pickaxe | I | **[T] [V] [L]** | *The Core-Striker's precision.* Breaking an ore block cascades and shatters the entire connected vein. Seamlessly chains across standard, deepslate, and nether-based geological variants up to a 64-block threshold. |
+| **Veinminer** | Pickaxe | I | **[T] [V] [L]** | *The Core-Striker's precision.* Breaking an ore block cascades and shatters the entire connected vein. Seamlessly chains across standard, deepslate, and nether-based geological variants up to a 64-block threshold. <br><br>*(❌ **Incompatible with:** Tunnel)* |
 | **Tunnel** | Pickaxe, Shovel | I | **[T] [V] [L]** | *The Earth-Breaker's stride.* Excavates a clean 3x3 grid centered on the targeted block, provided the tool is capable of mining it. <br><br>*(❌ **Incompatible with:** Veinminer)* |
 | **Aerial Agility** | Harness | V | **[V] [L]** | *The grace of a soaring spirit.* Increases boost power by 15% per level. |
-| Replanter | Hoe | I | [T] [V] [L] | The Lifestitcher’s touch. Automatically consumes one seed to replant fully grown crops upon harvest. Works on: Wheat, Carrots, Potatoes, Beetroots, Nether Wart, and Cocoa Beans. |
+| **Replanter** | Hoe | I | **[T] [V] [L]** | *The Lifestitcher’s touch.* Automatically consumes one seed to replant fully grown crops upon harvest. Works on: Wheat, Carrots, Potatoes, Beetroots, Nether Wart, and Cocoa Beans. |
 | **SoulBound** | All Gear / Shulkers | I | **None** | *An eternal anchor.* Retains the item in its exact inventory slot upon death instead of dropping it. Works perfectly on individual tools, armor, and entire shulker boxes. <br><br>*(⚠️ **Note:** The enchantment exists in the server files but is currently unreleased; there is no way to acquire it in survival at this time.)* |
 
 ---
