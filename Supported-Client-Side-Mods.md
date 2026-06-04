@@ -20,7 +20,9 @@ To get the full benefits on WoHCraft, you will need to add the client mod to you
 
 > ⚠️ **Note:** JourneyMap requires a mod loader. Ensure you are launching Minecraft using the correct loader (such as Fabric) corresponding to your client profile.
 
+
 ---
+
 
 # 📊 MiniHUD Support
 
