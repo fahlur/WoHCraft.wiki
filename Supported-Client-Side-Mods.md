@@ -1,11 +1,71 @@
 # 🔌 WoHCraft Supported Mods Directory
 
-Welcome to the official WoHCraft client-side mod guide. To enhance your experience, we have integrated server-side components for several popular utility mods. Below you will find configuration steps, features, and safe-download links.
+Welcome to the official WoHCraft client-side mod guide. To enhance your experience, we have integrated server-side components for several popular utility and immersion mods. Below you will find configuration steps, features, and safe-download links.
 
 ## 📌 Quick Navigation
+* [🎙️ Simple Voice Chat](#️-simple-voice-chat)
 * [🗺️ JourneyMap Support](#-journeymap-support)
 * [📊 MiniHUD Support](#-minihud-support)
 * [🍖 AppleSkin Support](#-appleskin-support)
+
+---
+
+# 🎙️ Simple Voice Chat
+
+To enhance immersion and community interaction on the server, we utilize the **Simple Voice Chat** mod. This allows for real-time proximity-based audio, private group channels, and immersive sound mechanics.
+
+### 📥 Required Installation Files
+To use voice chat, you must have the mod installed on your local game profile. Make sure your version matches our current profile settings.
+
+| File Component | Modrinth Link | CurseForge Link |
+| :--- | :--- | :--- |
+| **1. Simple Voice Chat** | [Modrinth](https://modrinth.com/plugin/simple-voice-chat) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat) |
+| **2. Fabric API** *(Required Dependency)* | [Modrinth](https://modrinth.com/mod/fabric-api) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fabric-api) |
+
+> ⚠️ **Important:** While this mod is highly recommended to fully hear or speak with other players, it is completely optional. You can still connect and play on the server without it.
+
+<br>
+
+### ⚙️ Server Configuration Settings
+We have tuned our voice settings to balance realism with gameplay. Below are our active server-side distance thresholds and rules:
+
+| Setting | Value | Description |
+| :--- | :--- | :--- |
+| **Max Voice Distance** | `48.0` Blocks | The maximum range at which your voice can be heard normally. |
+| **Whisper Distance** | `24.0` Blocks | The reduced range when using the "Whisper" function. |
+| **Group Chats** | `Enabled` | Create private, distance-independent group radio channels. |
+| **Recording** | `Allowed` | Voice chat audio is allowed to be recorded for content creation. |
+
+<br>
+
+### ⌨️ Default Controls & Keybinds
+Once in-game, you can manage your audio settings and channels using these primary hotkeys:
+
+* <kbd>V</kbd> **Settings Menu** — Open the main configuration dashboard (select your Mic/Speakers, test levels, adjust player volumes).
+* <kbd>H</kbd> **Group Chat Menu** — Create, join, or manage custom private radio channels.
+* <kbd>M</kbd> **Microphone Mute** — Instantly toggle your microphone on or off.
+* <kbd>N</kbd> **Deafen Toggle** — Mute all incoming audio from other players.
+* <kbd>Left Alt</kbd> **Push-to-Talk** — Holds open your voice line (if "Push-to-Talk" activation is selected in the settings menu).
+
+<br>
+
+### 🛠️ Custom In-Game Audio Items
+The server-side component activates recipes for specialized audio hardware you can craft:
+
+* 📻 **Radio:** Allows for secure, long-distance communication with players on the same channel across the map.
+* 🎙️ **Recorder:** Used to capture live audio clips in-world and play them back later.
+* 🔊 **Speaker:** Broadcasts recorded audio or active transmissions directly to a localized area.
+
+<br>
+
+### ❓ Troubleshooting & Common Issues
+
+> 💡 **I can't hear anyone!**
+> 1. Press <kbd>V</kbd> and ensure your **Output Device** is explicitly set to your headphones/speakers rather than *Default*.
+> 2. Look at the volume sliders and verify your **Voice Chat Volume** is not accidentally set to 0%.
+
+> 🛑 **The voice icon in the corner is crossed out or red!**
+> This indicates that your client mod isn't establishing a handshake with the server's voice port, or your operating system is blocking microphone access. Double-check your **Input Device** in the <kbd>V</kbd> settings menu, or run `/reload` on your connection.
 
 ---
 
