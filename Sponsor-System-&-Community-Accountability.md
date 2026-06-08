@@ -16,6 +16,23 @@ This system gives you the freedom to shape our world. We trust our community, an
 
 ---
 
+## 🚀 How to Invite a Player
+You can invite your friends instantly using chat commands or our custom UI. Choose whichever method is easiest for you:
+
+### Method 1: Chat Command
+* Type `/invite <player>` directly in game chat.
+
+### Method 2: Main Menu Route
+* Press **ESC** on your keyboard.
+* Click **WoHCraft Menu**.
+* Select **Invite Player**.
+
+### Method 3: Quick Access Key
+* Press **G** (default quick access key).
+* Select **Invite Player**.
+
+---
+
 ## 🛑 Consequences for Bad Invitees
 
 If an invited player breaks server rules, the administration team will take swift action. Penalties are evaluated on a case-by-case basis. Punishments can range **up to, but do not necessarily include**, the maximum actions listed below:
