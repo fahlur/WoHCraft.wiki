@@ -6,6 +6,44 @@ Discover unique items and powerful artifacts exclusive to the server. These item
 
 ---
 
+## 📖 Armor Statues Manual
+**Item:** Armor Statues Manual
+> *A comprehensive guide written by The Architect for modifying and posing your armor stands.*
+
+This manual is an essential tool for any builder looking to add life and personality to their displays. It provides instructions on how to cycle through various poses for any standard armor stand in your world.
+
+### Crafting Recipe
+| | | |
+| :---: | :---: | :---: |
+|  | **Stone** |  |
+| **Ink Sace** | **Book** | **Feather** |
+|  | **Armor Stand** |  |
+
+### 🛠 Instructions
+When you craft and obtain this book, it contains the following instructions for modifying your armor stands:
+
+> ****Armor Statues****
+> By: The Architect
+> Welcome to the manual for your new Armor Stand pose system!
+> 
+> ****How to Use:****
+> 1. Hold this book in your main hand.
+> 2. Shift + Right-click any Armor Stand.
+> 3. The stand will cycle to the next pose.
+> 
+> ****Tips:****
+> * It will loop back to the start once it reaches the end.
+> * Works on all standard Armor Stands.
+
+### 💎 Required Materials & Variations
+*   **1x Stone**
+*   **1x Ink Sac**
+*   **1x Book** 
+*   **1x Feather** 
+*   **1x Armor Stand** 
+
+---
+
 ## 🎒 Expanded Bundle
 **Item:** Bundle  
 > *A versatile satchel for the organized traveler.*
