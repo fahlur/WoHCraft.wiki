@@ -21,15 +21,23 @@ You can invite your friends instantly using chat commands or our custom UI. Choo
 
 ### Method 1: Chat Command
 * Type `/invite <player>` directly in game chat.
+> [!IMPORTANT]
+> For Bedrock players add a ` . ` before their name.
 
 ### Method 2: Main Menu Route
 * Press **ESC** on your keyboard.
 * Click **WoHCraft Menu**.
 * Select **Invite Player**.
+* Type their name in the box and click "Confirm Sponsor Invite"
+> [!IMPORTANT]
+> For Bedrock players add a ` . ` before their name.
 
 ### Method 3: Quick Access Key
 * Press **G** (default quick access key).
 * Select **Invite Player**.
+* Type their name in the box and click "Confirm Sponsor Invite">
+> [!IMPORTANT]
+> For Bedrock players add a ` . ` before their name.
 
 ---
 
