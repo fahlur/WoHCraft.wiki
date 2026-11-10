@@ -75,8 +75,8 @@ The **Vitalis** is a custom crafting material and loot drop used for repairing t
 ### 🛠️ Crafting Recipe
 | | | |
 | :---: | :---: | :---: |
-| | **Diamond** | |
-| | **Copper Ingot** | **Lapis Lazuli** |
+| | | |
+| **Diamond** | **Copper Ingot** | **Lapis Lazuli** |
 | | | |
 
 ---
