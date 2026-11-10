@@ -70,7 +70,7 @@ We have modified the Bundle recipe to make it more accessible and logical for ea
 
 The **Vitalis** is a custom crafting material and loot drop used for repairing tools, weapons, and armor. Depending on the tier of the item and the number of enchantments applied to it, a specific amount of Vitalis is required. **No EXP is required at all** when using this item for repairs.
 * **Acquisition:** Crafted via custom shapeless recipes or found within world loot tables.
-* **Crafting Recipe:** Shapeless crafting using `1x Diamond`, `1x Lapis Lazuli`, and `1x Copper Ingot` to yield **4x Vitalis**[cite: 3].
+* **Crafting Recipe:** Shapeless crafting using `1x Diamond`, `1x Lapis Lazuli`, and `1x Copper Ingot` to yield **4x Vitalis**.
 
 ### 🛠️ Crafting Recipe
 | | | |
@@ -87,7 +87,7 @@ The **Vitalis** is a custom crafting material and loot drop used for repairing t
 
 The **Gold Bound Book** is a specialized crafting component designed for high-tier enchanting. 
 * **Mechanics & Utility:** It features higher enchantability, acting identically to a gold item in the enchanting table. It stacks up to 16 items.
-* **Crafting Recipe:** Shaped crafting with a standard `Book` in the center surrounded by `4x Gold Ingots` (top, bottom, left, and right) to yield **1x Gold Bound Book**[cite: 4].
+* **Crafting Recipe:** Shaped crafting with a standard `Book` in the center surrounded by `4x Gold Ingots` (top, bottom, left, and right) to yield **1x Gold Bound Book**.
 
 ### 🛠️ Crafting Recipe
 | | | |
