@@ -38,6 +38,13 @@ We have modified Vaults to be repeatable resources rather than one-time rewards.
 
 ---
 
+## 🐉 Ender Dragon & End Mechanics
+**Feature:** Renewable Dragon Egg Spawn  
+> *The ultimate trophy, no longer bound by singular fate.*
+
+The Ender Dragon fights have been adjusted to reward persistent conquerors of the End dimension.
+* **Mechanics & Utility:** The **Dragon Egg** will now respawn upon the death of the Ender Dragon **every single time** the dragon is killed, removing its status as a one-time-per-world item and allowing every victory to be fully rewarded.
+
 ## 🛡️ Items & Combat
 
 ### 📦 Shulker Box Stacking
