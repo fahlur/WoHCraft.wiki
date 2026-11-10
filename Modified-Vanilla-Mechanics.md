@@ -51,7 +51,7 @@ Totems have been heavily buffed to act as a true "safety net."
 *   **Void Protection:** If you fall into the **Void**, the Totem will activate, saving you and teleporting you back to safety.
 
 ### 🛠️ Anvils & Enchanting
-*   **Level Cap:** The "Too Expensive!" limit has been removed. Anvil costs will **never exceed 39 levels**, allowing you to maintain and upgrade your gear indefinitely.
+*   **Level Cap:** The "Too Expensive!" limit has been removed. Anvil costs will **never exceed 35 levels**, allowing you to maintain and upgrade your gear indefinitely.
 *   **Crossbows:** Can now be enchanted with **Flame**, allowing you to fire flaming arrows/fireworks.
 *   **Infinity Enchantment:** To clear up precious inventory space, Infinity bows no longer require you to carry a regular arrow in your inventory to draw back and fire. 
     *   *Ammo Priority:* Specialized ammunition like **Tipped Arrows** or **Spectral Arrows** will still be prioritized and consumed normally if they are equipped in either your hands.
