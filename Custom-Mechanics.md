@@ -1,6 +1,10 @@
 > [!NOTE]
 > **Wiki Under Development:** This page is currently a work in progress. Content may be added, removed, or updated as new features are implemented within the **StellarEngine** suite. Check back frequently for the latest information.
 
+* **Death Visuals & Audio:** Added a new **Death Sound** and **Lightning Strike** effect (visual & audio only) that triggers at the player's exact location upon death.
+  * *Safety:* The lightning strike **will not destroy items** nor create fire.
+  * *Broadcast Range:* The distance at which other players can hear the death sound will be configurable in the future; it is currently set to a **250-block radius** from the location of death.
+
 ## 📖 Villager Inspection Tool
 
 The **Villager Inspection Tool** is a server utility designed to help players and staff track down elusive villager mechanics. Instead of guessing where a villager is pathfinding or why they refuse to restock their trades, you can query their internal AI data directly using a standard **Book and Quill**.
