@@ -1,9 +1,16 @@
 > [!NOTE]
 > **Wiki Under Development:** This page is currently a work in progress. Content may be added, removed, or updated as new features are implemented within the **StellarEngine** suite. Check back frequently for the latest information.
 
-* **Death Visuals & Audio:** Added a new **Death Sound** and **Lightning Strike** effect (visual & audio only) that triggers at the player's exact location upon death.
-  * *Safety:* The lightning strike **will not destroy items** nor create fire.
-  * *Broadcast Range:* The distance at which other players can hear the death sound will be configurable in the future; it is currently set to a **250-block radius** from the location of death.
+## ⚡ Death Visuals & Audio
+**Feature:** Custom Death Lightning & Sound  
+> *A tempest marks the fallen. The skies reverberate with their defeat.*
+
+When a player meets their demise, a custom global death sequence triggers at their last known location to inform nearby players of their fate.
+
+### 🛠️ Mechanics & Utility
+* **Visuals & Audio:** Triggers a **Death Sound** and **Lightning Strike** at the exact coordinates of the player's death.
+* **Safety & Protection:** The lightning strike is strictly visual and auditory—it **will not destroy dropped items** nor ignite fire on surrounding blocks.
+* **Broadcast Range:** The hearing radius for the death sound will be fully configurable in the future; it is currently set to a **250-block radius** from the location of death.
 
 ## 📖 Villager Inspection Tool
 
