@@ -98,6 +98,24 @@ The **Gold Bound Book** is a specialized crafting component designed for high-ti
 
 ---
 
+## 🎣 Stasis Rod
+**Item:** Custom Utility Tool (Unique Artifact)  
+> *Anchored by ancient resonance. Suspends mechanisms in temporal stillness.*
+
+The **Stasis Rod** is a specialized utility tool designed for remote redstone logic and pressure plate manipulation.
+* **Mechanics & Utility:** Right-clicking a **Wooden Pressure Plate** links and activates the plate indefinitely, holding it in a toggled state until the Stasis Rod is used again to deactivate it.
+* **Requirements:** The chunk containing the linked Wooden Pressure Plate must be loaded for the activation state to function properly.
+* **Crafting Recipe:** Shaped crafting arranged vertically with an `Echo Shard` at the top, a `Fishing Rod` in the center, and a `Redstone Torch` at the bottom.
+
+### 🛠️ Crafting Recipe
+| | | |
+| :---: | :---: | :---: |
+| | **Echo Shard** | |
+| | **Fishing Rod** | |
+| | **Redstone Torch** | |
+
+---
+
 ## 🐚 Call of the Wild
 **Item:** Goat Horn (Unique Artifact)  
 > *Bound by the heart of the deep tides. The sky weeps at its command.*
