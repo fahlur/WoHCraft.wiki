@@ -64,6 +64,26 @@ We have modified the Bundle recipe to make it more accessible and logical for ea
 
 ---
 
+## 💎 Vitalis
+**Item:** Custom Material (Variable Repair Agent)  
+> *Bound by durability and essence. Restores gear without the weight of experience.*
+
+The **Vitalis** is a custom crafting material and loot drop used for repairing tools, weapons, and armor. Depending on the tier of the item and the number of enchantments applied to it, a specific amount of Vitalis is required. **No EXP is required at all** when using this item for repairs.
+* **Acquisition:** Crafted via custom recipes or found within world loot tables.
+* **Crafting Recipe:** Shaped crafting using `1x Diamond` (top-left), `1x Lapis Lazuli` (top-right), and `1x Copper Ingot` (center) to yield **4x Vitalis**[cite: 3].
+
+---
+
+## 📖 Gold Bound Book
+**Item:** Custom Enchanter Book (Unique Artifact)  
+> *Pages woven with gold, thirsting for the mystic arts.*
+
+The **Gold Bound Book** is a specialized crafting component designed for high-tier enchanting. 
+* **Mechanics & Utility:** It features higher enchantability, acting identically to a gold item in the enchanting table. It stacks up to 16 items.
+* **Crafting Recipe:** Shaped crafting with a standard `Book` in the center surrounded by `4x Gold Ingots` (top, bottom, left, and right) to yield **1x Gold Bound Book**[cite: 4].
+
+---
+
 ## 🐚 Call of the Wild
 **Item:** Goat Horn (Unique Artifact)  
 > *Bound by the heart of the deep tides. The sky weeps at its command.*
