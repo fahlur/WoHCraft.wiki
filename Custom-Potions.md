@@ -192,4 +192,4 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Luck** | 1:00 | -:- | -:- | 0:15 | -:- | Treasure Chest Loot Only |
 | **Bad Luck** | 1:00 | -:- | -:- | 0:15 | -:- | Treasure Chest Loot Only |
-| **Hero of the Village** | 5:00 | -:- | -:- | 1:15 | -:- | Treasure Chest Loot Only |
+| **Hero of the Village** | 5:00 | -:- | -:- | 1:15 | -:- | Wandering Trader |
