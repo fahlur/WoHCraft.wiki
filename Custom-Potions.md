@@ -188,8 +188,8 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 > [!WARNING]
 > **Non-Brewable Potions:** These potions cannot be brewed at a Stand and are obtainable **only via Treasure Chest Loot**. They feature fixed stats and are incompatible with Redstone or Glowstone modifiers.
 
-| Potion Effect | Drinkable / Splash | Extended Duration | Level II Duration | Lingering | Tipped Arrow | Acquisition |
+| Potion Effect | Drinkable / Splash | Extended Duration | Level II Duration | Lingering | Tipped Arrow | Acquisition / Notes |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Luck** | 1:00 | -:- | -:- | 0:15 | -:- | Wandering Trader |
-| **Bad Luck** | 1:00 | -:- | -:- | 0:15 | -:- | Treasure Chest Loot Only |
+| **Bad Luck** | 3:00 | -:- | -:- | 3:00 | 0:45 | Wandering Trader |
+| **Luck** | 5:00 | -:- | -:- | 1:15 | 0:37 | Wandering Trader |
 | **Hero of the Village** | 5:00 | -:- | -:- | 1:15 | -:- | Treasure Chest Loot Only |
