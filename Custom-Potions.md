@@ -190,6 +190,6 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 
 | Potion Effect | Drinkable / Splash | Extended Duration | Level II Duration | Lingering | Tipped Arrow | Acquisition |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Luck** | 1:00 | -:- | -:- | 0:15 | -:- | Treasure Chest Loot Only |
+| **Luck** | 1:00 | -:- | -:- | 0:15 | -:- | Wandering Trader |
 | **Bad Luck** | 1:00 | -:- | -:- | 0:15 | -:- | Treasure Chest Loot Only |
-| **Hero of the Village** | 5:00 | -:- | -:- | 1:15 | -:- | Wandering Trader |
+| **Hero of the Village** | 5:00 | -:- | -:- | 1:15 | -:- | Treasure Chest Loot Only |
