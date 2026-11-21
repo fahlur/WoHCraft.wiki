@@ -172,7 +172,7 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 ---
 
 ### Darkness
-* **Recipe:** `Potion of Glowing` + `Fermented Spider Eye`
+* **Recipe:** `Potion of Glowing` + `Echo Shard`
 * **Modifiers:** `Redstone Only` | `No Level II` *(Level II flash-blinds players completely)*
 
 | Potion Type | Base Duration | Extended Duration | Level II Duration |
