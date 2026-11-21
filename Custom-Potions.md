@@ -69,7 +69,7 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 ---
 
 ### Levitation
-* **Recipe:** `Potion of Slow Falling` + `Fermented Spider Eye`
+* **Recipe:** `Potion of Slow Falling` + `Shulker Shell`
 * **Modifiers:** `Redstone Only` | `No Level II` *(Prevents instant fall-damage deaths)*
 
 | Potion Type | Base Duration | Extended Duration | Level II Duration |
