@@ -1,6 +1,6 @@
 # Wandering Trader Custom Trades
 
-The **StellarEngine** mod enhances the vanilla Wandering Trader by appending two additional custom trade slots to their existing inventory. Whenever a Wandering Trader spawns or refreshes its trades, it retains its first 5 vanilla offers and adds **1 Common Trade** and **1 Rare/Legendary Trade** selected at random from the pools below.
+The **StellarEngine** mod enhances the vanilla Wandering Trader by appending two additional custom trade slots to their existing inventory. Whenever a Wandering Trader spawns, it retains its first 5 vanilla offers and adds **1 Common Trade** and **1 Rare/Legendary Trade** selected at random from the pools below.
 
 ---
 
