@@ -67,7 +67,7 @@ Totems have been heavily buffed to act as a true "safety net."
 
 ### 🔨 The Mace
 To balance the power of the heavy smash, we have introduced a brief recovery window.
-*   **Cooldown:** There is now a **4 second cooldown** between successful smash attacks.
+*   **Cooldown:** There is now a **3 second cooldown** between successful smash attacks.
 
 ### 🐷 Piglin Interaction
 *   **Gold Trims:** Piglins now recognize the value of **Gold Armor Trims**. Wearing any armor piece with a Gold Trim will prevent Piglins from becoming aggressive, just like wearing solid Gold armor.
