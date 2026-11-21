@@ -22,23 +22,11 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 * **Recipe:** `Awkward Potion` + `Heart of the Sea`
 * **Modifiers:** `Redstone Only` | `No Level II`
 
-| Potion Type | Base Duration | Extended Duration | Level II Duration |
-| :--- | :---: | :---: | :---: |
-| **Drinkable / Splash** | 3:00 | -:- | -:- |
-| **Lingering** | 0:45 | -:- | -:- |
-| **Tipped Arrow** | -:- | -:- | -:- |
-
 ---
 
 ### Dolphin’s Grace
 * **Recipe:** `Awkward Potion` + `Nautilus Shell`
 * **Modifiers:** `Redstone Only` | `No Level II` *(Prevents chunk-loading issues)*
-
-| Potion Type | Base Duration | Extended Duration | Level II Duration |
-| :--- | :---: | :---: | :---: |
-| **Drinkable / Splash** | 1:30 | -:- | -:- |
-| **Lingering** | 0:22 | -:- | -:- |
-| **Tipped Arrow** | -:- | -:- | -:- |
 
 ---
 
@@ -48,35 +36,17 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 * **Recipe:** `Awkward Potion` + `Amethyst Shard`
 * **Modifiers:** `Both Allowed` *(Redstone or Glowstone)*
 
-| Potion Type | Base Duration | Extended Duration | Level II Duration |
-| :--- | :---: | :---: | :---: |
-| **Drinkable / Splash** | 3:00 | -:- | -:- |
-| **Lingering** | 0:45 | -:- | -:- |
-| **Tipped Arrow** | -:- | -:- | -:- |
-
 ---
 
 ### Mining Fatigue
 * **Recipe:** `Potion of Haste` + `Prismarine Shard`
 * **Modifiers:** `Glowstone Only` | `No Extended` *(Prevents long-term PvP griefing)*
 
-| Potion Type | Base Duration | Extended Duration | Level II Duration |
-| :--- | :---: | :---: | :---: |
-| **Drinkable / Splash** | 1:30 | -:- | -:- |
-| **Lingering** | 0:22 | -:- | -:- |
-| **Tipped Arrow** | -:- | -:- | -:- |
-
 ---
 
 ### Levitation
 * **Recipe:** `Potion of Slow Falling` + `Shulker Shell`
 * **Modifiers:** `Redstone Only` | `No Level II` *(Prevents instant fall-damage deaths)*
-
-| Potion Type | Base Duration | Extended Duration | Level II Duration |
-| :--- | :---: | :---: | :---: |
-| **Drinkable / Splash** | 0:30 | -:- | -:- |
-| **Lingering** | 0:07 | -:- | -:- |
-| **Tipped Arrow** | -:- | -:- | -:- |
 
 ---
 
@@ -86,23 +56,11 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 * **Recipe:** `Awkward Potion` + `Golden Apple`
 * **Modifiers:** `Glowstone Only` | `No Extended` *(Golden hearts do not passively regenerate)*
 
-| Potion Type | Base Duration | Extended Duration | Level II Duration | Special Notes |
-| :--- | :---: | :---: | :---: | :--- |
-| **Drinkable / Splash** | 1:30 | -:- | -:- | — |
-| **Lingering** | 0:22 | -:- | -:- | — |
-| **Tipped Arrow** | -:- | -:- | -:- | — |
-
 ---
 
 ### Health Boost
 * **Recipe:** `Awkward Potion` + `Torchflower`
 * **Modifiers:** `Fixed Stats`
-
-| Potion Type | Base Duration | Extended Duration | Level II Duration |
-| :--- | :---: | :---: | :---: |
-| **Drinkable / Splash** | 3:00 | -:- | -:- |
-| **Lingering** | 0:45 | -:- | -:- |
-| **Tipped Arrow** | -:- | -:- | -:- |
 
 ---
 
@@ -122,12 +80,6 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 * **Recipe:** `Awkward Potion` + `Wither Rose`
 * **Modifiers:** `Both Allowed` *(Redstone or Glowstone | Mirrors vanilla Poison logic)*
 
-| Potion Type | Base Duration | Extended Duration | Level II Duration |
-| :--- | :---: | :---: | :---: |
-| **Drinkable / Splash** | 0:45 | -:- | -:- |
-| **Lingering** | 0:11 | -:- | -:- |
-| **Tipped Arrow** | -:- | -:- | -:- |
-
 ---
 
 ## 🍎 4. Sustenance & Metabolic Potions
@@ -135,25 +87,13 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 ### Saturation
 * **Recipe:** `Awkward Potion` + `Pitcher Pod`
 * **Modifiers:** `Fixed Level VI (Amplifier 5)`
-
-| Potion Type | Base Duration | Extended Duration | Level II Duration | Special Notes |
-| :--- | :---: | :---: | :---: | :--- |
-| **Drinkable / Splash** | 0:01 | -:- | -:- | Instant saturation burst (Level VI) |
-| **Lingering** | 0:01 | -:- | -:- | Instant saturation cloud (Level VI) |
-| **Tipped Arrow** | -:- | -:- | -:- | — |
+* **Notes:** Instant saturation burst (Level VI)
 
 ---
 
 ### Hunger
 * **Recipe:** `Potion of Saturation` + `Rotten Flesh`
 * **Modifiers:** `Fixed Stats`
-
-| Potion Type | Base Duration | Extended Duration | Level II Duration |
-| :--- | :---: | :---: | :---: |
-| **Drinkable** | 0:45 | -:- | -:- |
-| **Splash** | 0:30 | -:- | -:- |
-| **Lingering** | 0:07 | -:- | -:- |
-| **Tipped Arrow** | -:- | -:- | -:- |
 
 ---
 
@@ -163,23 +103,11 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 * **Recipe:** `Awkward Potion` + `Glowstone Block`
 * **Modifiers:** `Redstone Only` | `No Level II` *(Effect is binary)*
 
-| Potion Type | Base Duration | Extended Duration | Level II Duration |
-| :--- | :---: | :---: | :---: |
-| **Drinkable / Splash** | 3:00 | -:- | -:- |
-| **Lingering** | 0:45 | -:- | -:- |
-| **Tipped Arrow** | -:- | -:- | -:- |
-
 ---
 
 ### Darkness
 * **Recipe:** `Potion of Glowing` + `Echo Shard`
 * **Modifiers:** `Redstone Only` | `No Level II` *(Level II flash-blinds players completely)*
-
-| Potion Type | Base Duration | Extended Duration | Level II Duration |
-| :--- | :---: | :---: | :---: |
-| **Drinkable / Splash** | 0:30 | -:- | -:- |
-| **Lingering** | 0:07 | -:- | -:- |
-| **Tipped Arrow** | -:- | -:- | -:- |
 
 ---
 
@@ -188,8 +116,8 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 > [!WARNING]
 > **Non-Brewable Potions:** These potions cannot be brewed at a Stand and are obtainable **only via Treasure Chest Loot**. They feature fixed stats and are incompatible with Redstone or Glowstone modifiers.
 
-| Potion Effect | Drinkable / Splash | Extended Duration | Level II Duration | Lingering | Tipped Arrow | Acquisition / Notes |
+| Potion Effect | Acquisition / Notes |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Bad Luck** | 3:00 | -:- | -:- | 3:00 | 0:45 | Wandering Trader |
-| **Luck** | 5:00 | -:- | -:- | 1:15 | 0:37 | Wandering Trader |
-| **Hero of the Village** | 5:00 | -:- | -:- | 1:15 | -:- | Treasure Chest Loot Only |
+| **Bad Luck** | Wandering Trader |
+| **Luck**  | Wandering Trader |
+| **Hero of the Village** | Treasure Chest Loot Only |
