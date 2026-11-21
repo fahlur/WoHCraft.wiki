@@ -68,12 +68,6 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 * **Recipe:** `Awkward Potion` + `Turtle Scute`
 * **Modifiers:** `Fixed Stats`
 
-| Potion Type | Base Duration | Extended Duration | Level II Duration |
-| :--- | :---: | :---: | :---: |
-| **Drinkable / Splash** | 1:30 | -:- | -:- |
-| **Lingering** | 0:22 | -:- | -:- |
-| **Tipped Arrow** | -:- | -:- | -:- |
-
 ---
 
 ### Wither
@@ -117,7 +111,7 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 > **Non-Brewable Potions:** These potions cannot be brewed at a Stand and are obtainable **only via Treasure Chest Loot**. They feature fixed stats and are incompatible with Redstone or Glowstone modifiers.
 
 | Potion Effect | Acquisition / Notes |
-| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| :--- | :--- |
 | **Bad Luck** | Wandering Trader |
 | **Luck**  | Wandering Trader |
 | **Hero of the Village** | Treasure Chest Loot Only |
