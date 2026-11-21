@@ -57,7 +57,7 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 ---
 
 ### Mining Fatigue
-* **Recipe:** `Potion of Haste` + `Fermented Spider Eye`
+* **Recipe:** `Potion of Haste` + `Prismarine Shard`
 * **Modifiers:** `Glowstone Only` | `No Extended` *(Prevents long-term PvP griefing)*
 
 | Potion Type | Base Duration | Extended Duration | Level II Duration |
@@ -145,7 +145,7 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 ---
 
 ### Hunger
-* **Recipe:** `Potion of Saturation` + `Fermented Spider Eye`[cite: 2] *(Corrupted Saturation)*
+* **Recipe:** `Potion of Saturation` + `Rotten Flesh`
 * **Modifiers:** `Fixed Stats`
 
 | Potion Type | Base Duration | Extended Duration | Level II Duration |
