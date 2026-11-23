@@ -45,6 +45,9 @@ We have modified Vaults to be repeatable resources rather than one-time rewards.
 The Ender Dragon fights have been adjusted to reward persistent conquerors of the End dimension.
 * **Mechanics & Utility:** The **Dragon Egg** will now respawn upon the death of the Ender Dragon **every single time** the dragon is killed, removing its status as a one-time-per-world item and allowing every victory to be fully rewarded.
 
+**Feature:** Renewable Dragon Head Spawn  
+> The ender dragon has a 10% chance of dropping its head.
+
 ## 🛡️ Items & Combat
 
 ### 📦 Shulker Box Stacking
