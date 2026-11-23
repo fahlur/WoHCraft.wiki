@@ -8,6 +8,7 @@ Beyond the standard library of enchantments, the server features unique, powerfu
 *   **[T]** : Enchanting Table
 *   **[V]** : Villager Trading (Librarians)
 *   **[L]** : Loot & Treasure (Dungeons, Ancient Cities, etc.)
+*   **[CRAFT]** : This will always be linked to the custom crafting recipes page to the recipe of the enchantment.
 
 ---
 
