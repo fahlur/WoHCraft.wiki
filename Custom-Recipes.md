@@ -165,6 +165,35 @@ On this server, obtaining wings is a feat of engineering and combat prowess. No 
 
 ---
 
+## ⚙️ Reinforced Dispenser
+**Item:** Dispenser  
+> *Why dismantle a bow when you can string the mechanism directly onto the frame?*
+
+On this server, automating redstone contraptions doesn't require crafting a separate Bow first. You can assemble a **Dispenser** directly by stringing **Sticks** and **String** around a **Dropper** in either mirror orientation.
+
+### Crafting Recipes
+
+#### Orientation A (Right-Facing String)
+| | | |
+| :---: | :---: | :---: |
+| | **Stick** | **String** |
+| **Stick** | **Dropper** | **String** |
+| | **Stick** | **String** |
+
+#### Orientation B (Left-Facing String)
+| | | |
+| :---: | :---: | :---: |
+| **String** | **Stick** | |
+| **String** | **Dropper** | **Stick** |
+| **String** | **Stick** | |
+
+### 💎 Required Materials
+-   **1x Dropper:** The core housing and ejection mechanism.
+-   **3x Sticks:** The structural tension arms.
+-   **3x String:** The draw string needed to launch projectiles.
+
+---
+
 ## 🪚 Utility Recipes: The Stonecutter
 
 We have expanded the **Stonecutter** to act as a versatile woodworking station. This allows for precise control over your building materials without needing an axe.
