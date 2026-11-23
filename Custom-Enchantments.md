@@ -49,7 +49,7 @@ Beyond the standard library of enchantments, the server features unique, powerfu
 | **Tunnel** | Pickaxe, Shovel | I | **[T] [V] [L]** | *The Earth-Breaker's stride.* Excavates a clean 3x3 grid centered on the targeted block, provided the tool is capable of mining it. <br><br>*(❌ **Incompatible with:** Veinminer)* |
 | **Aerial Agility** | Harness | V | **[V] [L]** | *The grace of a soaring spirit.* Increases boost power by 15% per level. |
 | **Replanter** | Hoe | I | **[T] [V] [L]** | *The Lifestitcher’s touch.* Automatically consumes one seed to replant fully grown crops upon harvest. Works on: Wheat, Carrots, Potatoes, Beetroots, Nether Wart, and Cocoa Beans. |
-| **SoulBound** | All Gear / Shulkers | I | Crafting | *An eternal anchor.* Retains the item in its exact inventory slot upon death instead of dropping it. Works perfectly on individual tools, armor, and entire shulker boxes. |
+| **SoulBound** | All Gear / Shulkers | I | [Crafting](https://github.com/fahlur/WoHCraft/wiki/Custom-Recipes#-soulbound)| *An eternal anchor.* Retains the item in its exact inventory slot upon death instead of dropping it. Works perfectly on individual tools, armor, and entire shulker boxes. |
 ---
 
 ## 📜 Acquisition FAQ
