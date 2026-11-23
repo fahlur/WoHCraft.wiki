@@ -44,6 +44,19 @@ When you craft and obtain this book, it contains the following instructions for 
 
 ---
 
+### Soulbound
+* **Applies To:** All armor, weapons, equipment, and Shulker Boxes
+* **Effect:** Keeps items enchanted with **Soulbound** in your inventory upon death so they stay with you on respawn.
+
+#### Crafting Recipe (3×3 Crafting Table)
+| Slot | Top | Middle | Bottom |
+| :--- | :--- | :--- | :--- |
+| **Left** | Dragon's Breath | Nether Star | Dragon's Breath |
+| **Center** | Enchanted Golden Apple | Book | Totem of Undying |
+| **Right** | Dragon's Breath | Nether Star | Dragon's Breath |
+
+---
+
 ## 🎒 Expanded Bundle
 **Item:** Bundle  
 > *A versatile satchel for the organized traveler.*
