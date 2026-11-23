@@ -49,11 +49,11 @@ When you craft and obtain this book, it contains the following instructions for 
 * **Effect:** Keeps items enchanted with **Soulbound** in your inventory upon death so they stay with you on respawn.
 
 #### Crafting Recipe (3×3 Crafting Table)
-| Slot | Top | Middle | Bottom |
-| :--- | :--- | :--- | :--- |
-| **Left** | Dragon's Breath | Nether Star | Dragon's Breath |
-| **Center** | Enchanted Golden Apple | Book | Totem of Undying |
-| **Right** | Dragon's Breath | Nether Star | Dragon's Breath |
+||||
+| :--- | :--- | :--- |
+| Dragon's Breath | Enchanted Golden Apple | Dragon's Breath |
+| Nether Star | Book | Nether Star |
+|  Dragon's Breath | Totem of Undying | Dragon's Breath |
 
 ---
 
