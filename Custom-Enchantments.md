@@ -19,6 +19,11 @@ Beyond the standard library of enchantments, the server features unique, powerfu
 | **Venom** | III | **[T] [V] [L]** | *Coats the blade in toxic bile.* 10% chance for Poison. <br><br>*(❌ **Incompatible with:** Withering, Fire Aspect)* |
 | **Wisdom** | V | **[T] [V] [L]** | *The blade learns from every strike.* Increases XP drops by 5% per level. |
 | **Withering** | II | **[T] [V] [L]** | *Touch of the abyss.* 10% chance for Wither effect. <br><br>*(❌ **Incompatible with:** Fire Aspect, Venom)* |
+
+---
+
+## ⛏️ Mace Enchantments
+| Enchantment | Slot | Max Level | Sources | Lore & Description |
 | **Alacrity** | Mace | I | **[T] [V] [L]** | Cuts the mace cooldown in half—from **3 seconds** down to **1.5 seconds** |
 
 ---
@@ -44,7 +49,6 @@ Beyond the standard library of enchantments, the server features unique, powerfu
 | **Aerial Agility** | Harness | V | **[V] [L]** | *The grace of a soaring spirit.* Increases boost power by 15% per level. |
 | **Replanter** | Hoe | I | **[T] [V] [L]** | *The Lifestitcher’s touch.* Automatically consumes one seed to replant fully grown crops upon harvest. Works on: Wheat, Carrots, Potatoes, Beetroots, Nether Wart, and Cocoa Beans. |
 | **SoulBound** | All Gear / Shulkers | I | Crafting | *An eternal anchor.* Retains the item in its exact inventory slot upon death instead of dropping it. Works perfectly on individual tools, armor, and entire shulker boxes. |
-
 ---
 
 ## 📜 Acquisition FAQ
