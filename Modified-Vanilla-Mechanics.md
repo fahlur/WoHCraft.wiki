@@ -72,6 +72,42 @@ To balance the power of the heavy smash, we have introduced a brief recovery win
 ### 🐷 Piglin Interaction
 *   **Gold Trims:** Piglins now recognize the value of **Gold Armor Trims**. Wearing any armor piece with a Gold Trim will prevent Piglins from becoming aggressive, just like wearing solid Gold armor.
 
+
+## Composting
+
+Many additional items and blocks can now be placed into a **Composter** to build up compost layers and produce bone meal. When an item successfully composts, it adds **1 layer** at a time (filling a composter to 7 layers before bone meal can be harvested).
+
+### How Chances Work
+* **Empty Composter Rule:** Adding an item to an empty composter uses the low compostable tier behavior, which adds **1 layer** immediately on an empty composter.
+* **Subsequent Layers:** Once the composter already has at least 1 layer, each item has a chance to add **1 additional layer** based on its tier below.
+
+---
+### Low Chance (30% chance for +1 layer)
+* **Dyes** (all 16 colors)
+* **Carpets** (all 16 colors)
+* **Wool** (all 16 colors)
+* **Chorus & End/Nether:** Chorus Fruit, Popped Chorus Fruit, Chorus Flower
+* **Honey & Slime:** Honey Block, Honeycomb Block, Slime Block
+* **Mob & Animal Drops:** Rotten Flesh, Egg, Turtle Egg, Leather, Goat Horn, Nautilus Shell
+* **Foliage & Ground Cover:** Dead Bush, Muddy Mangrove Roots, Pale Moss Carpet, Pale Hanging Moss, Bush, Firefly Bush, Cactus Flower, Dry Short Grass, Dry Tall Grass, Leaf Litter, Wildflowers
+* **Misc. Materials:** Charcoal, Paper, Cobweb
+
+### Low-Medium Chance (50% chance for +1 layer)
+* **Cooked Meats:** Cooked Chicken, Cooked Cod, Cooked Mutton, Cooked Porkchop, Cooked Rabbit, Cooked Beef, Cooked Salmon
+* **Nylium:** Crimson Nylium, Warped Nylium
+
+### Medium Chance (65% chance for +1 layer)
+* **Crops & Bees:** Poisonous Potato, Bee Nest
+* **Corals (Alive & Dead):** Tube Coral, Brain Coral, Bubble Coral, Fire Coral, Horn Coral, and their matching Coral Fans
+
+### Medium-High Chance (85% chance for +1 layer)
+* **Stews:** Beetroot Soup, Mushroom Stew, Rabbit Stew, Suspicious Stew
+* **Coral Blocks (Alive & Dead):** Tube Coral Block, Brain Coral Block, Bubble Coral Block, Fire Coral Block, Horn Coral Block (both alive and dead)
+* **Sculk:** Sculk Vein
+
+### Always Adds 1 Layer (100% chance for +1 layer)
+* **Fungi & Sculk:** Mycelium, Sculk, Sculk Catalyst, Sculk Shrieker, Sculk Sensor, Calibrated Sculk Sensor
+
 ---
 
 > [!TIP]
