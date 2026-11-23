@@ -24,6 +24,7 @@ Beyond the standard library of enchantments, the server features unique, powerfu
 
 ## ⛏️ Mace Enchantments
 | Enchantment | Slot | Max Level | Sources | Lore & Description |
+| :--- | :---: | :---: | :--- | :--- |
 | **Alacrity** | Mace | I | **[T] [V] [L]** | Cuts the mace cooldown in half—from **3 seconds** down to **1.5 seconds** |
 
 ---
