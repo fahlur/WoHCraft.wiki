@@ -44,7 +44,7 @@ When you craft and obtain this book, it contains the following instructions for 
 
 ---
 
-### Soulbound
+## 📖 Soulbound
 * **Applies To:** All armor, weapons, equipment, and Shulker Boxes
 * **Effect:** Keeps items enchanted with **Soulbound** in your inventory upon death so they stay with you on respawn.
 
