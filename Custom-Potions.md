@@ -13,6 +13,30 @@ Welcome to the official **Custom Alchemy & Brewing** documentation. This page ou
 
 ---
 
+## 🔥 Potent Blaze Powder
+**Item:** Blaze Powder *(Potent Blaze Powder)*  
+> *Superheated fuel distilled with potent sulfur to drive brewing stands at double speed.*
+
+**Potent Blaze Powder** upgrades standard brewing fuel for faster potion runs while holding **10 brews** per charge. It is intended exclusively as **brewing stand fuel** rather than a potion ingredient.
+
+### Crafting Recipe
+Shapeless crafting using **1x Potent Sulfur** and **1x Blaze Powder**:
+
+| | | |
+| :---: | :---: | :---: |
+| **Potent Sulfur** | **Blaze Powder** | |
+| | | |
+| | | |
+
+### 💎 Required Materials & Stats
+- **1x Potent Sulfur:** Provides the volatile catalytic boost.
+- **1x Blaze Powder:** Supplies the base powder fuel.
+- **Fuel Capacity:** **10 brews** per use.
+- **Brewing Speed:** **2x** standard speed.
+- **Slot Usage:** Valid in the **brewing fuel slot**; not intended for the top ingredient slot.
+
+---
+
 ## 🌊 1. Underwater & Environmental Utility
 
 > [!IMPORTANT]
